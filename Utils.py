@@ -12,7 +12,7 @@ import torch.nn.functional as F
 import torch.nn as nn
 from functools import partial
 import pandas as pd
-import open3d as o3d
+# import open3d as o3d # no support for python 3.13
 import cv2
 import numpy as np
 # from transformations import *
